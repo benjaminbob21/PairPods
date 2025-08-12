@@ -212,7 +212,7 @@ struct ContentView: View {
                 defer: false
             )
             window.center()
-            window.title = "About PairPods"
+            window.title = "About BobPods"
             window.contentView = NSHostingView(rootView: AboutView())
             window.isReleasedWhenClosed = false
             aboutWindow = window

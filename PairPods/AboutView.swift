@@ -17,7 +17,7 @@ struct AboutView: View {
         VStack(spacing: 16) {
             // App info section
             VStack(spacing: 8) {
-                Text("PairPods")
+                Text("BobPods")
                     .font(.title)
                     .bold()
                 Text("Version \(version) (Build \(build))")
